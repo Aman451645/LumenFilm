@@ -3,7 +3,11 @@
 **LumenFilm** (`com.lumenfilm.camera`) is a hardware-adaptive **Android Camera2 computational film camera** built from the ground up for mobile photographers who want real analog color science, flagship 16-bit RAW/DNG processing, optical multi-lens control, and offline AI composition guidance in a fast, tactile viewfinder.
 
 [![Download Latest APK](https://img.shields.io/badge/Download-Android%20APK-D4A040?style=for-the-badge&logo=android&logoColor=111114)](https://github.com/Aman451645/LumenFilm/releases/latest)
+[![Official 1-Year Key](https://img.shields.io/badge/1--Year%20Key-LUMEN--LAUNCH--2026--FREE-34C759?style=for-the-badge)](https://aman451645.github.io/LumenFilm/activation-key.html)
 [![Project Website](https://img.shields.io/badge/Website-LumenFilm-1B1B22?style=for-the-badge)](https://aman451645.github.io/LumenFilm/)
+
+> **Official 1-Year Free Pro Activation Key:** `LUMEN-LAUNCH-2026-FREE` ([How to activate](https://aman451645.github.io/LumenFilm/activation-key.html))  
+> **Simple One-Time Lifetime Plans:** Lumen Lite **₹99** · Lumen Plus **₹199** · Lumen Pro **₹299** (Pay once, own forever — no monthly fees!)
 
 
 ---

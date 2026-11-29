@@ -51,7 +51,7 @@
       var keyId = p.get('key') || '';
       var amount = Number(p.get('amount') || 0);
       var tier = (p.get('tier') || 'LITE').toUpperCase();
-      var cycle = (p.get('cycle') || 'MONTHLY').toUpperCase();
+      var cycle = (p.get('cycle') || 'LIFETIME').toUpperCase();
       var email = p.get('email') || '';
 
       var names = { LITE: 'Lumen Lite', PLUS: 'Lumen Plus', PRO: 'Lumen Pro' };
@@ -61,8 +61,9 @@
       document.getElementById('planTitle').textContent = planName;
       document.getElementById('rowPlan').textContent = planName;
       document.getElementById('rowPrice').textContent = inrLabel || 'INR';
+      var cycleLabel = cycle === 'LIFETIME' ? 'Lifetime Access (One-Time)' : (cycle === 'YEARLY' ? 'Annual Plan' : 'Monthly Plan');
       document.getElementById('planMeta').textContent =
-        (cycle === 'YEARLY' ? 'Annual Plan (Save 33%)' : 'Monthly Plan') + (email ? (' · ' + email) : '');
+        cycleLabel + (email ? (' · ' + email) : '');
       document.getElementById('payUpiBtn').textContent = 'Pay ' + inrLabel + ' via UPI';
 
       window.openUpiCheckout = function () {
