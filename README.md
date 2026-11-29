@@ -1,9 +1,10 @@
-# LumenFilm — Pro Analog Film & Computational Camera for Android
+﻿# LumenFilm â€” Pro Analog Film & Computational Camera for Android
 
 **LumenFilm** (`com.lumenfilm.camera`) is a hardware-adaptive **Android Camera2 computational film camera** built from the ground up for mobile photographers who want real analog color science, flagship 16-bit RAW/DNG processing, optical multi-lens control, and offline AI composition guidance in a fast, tactile viewfinder.
 
 [![Download Latest APK](https://img.shields.io/badge/Download-Android%20APK-D4A040?style=for-the-badge&logo=android&logoColor=111114)](https://github.com/Aman451645/LumenFilm/releases/latest)
 [![Project Website](https://img.shields.io/badge/Website-LumenFilm-1B1B22?style=for-the-badge)](https://aman451645.github.io/LumenFilm/)
+
 
 ---
 
@@ -16,7 +17,7 @@
 - **Organic Optical Effects**: GPU optical halation, highlight bloom, chromatic aberration, organic multi-tier film grain (`Superfine`, `Fine`, `Medium`, `Coarse`), and natural skin-tone preservation.
 
 ### 2. Hardware-Adaptive Computational Pipeline (Works on Every Android)
-- Automatically benchmarks your phone at launch — **CPU cores & frequency, RAM, GPU float FBO support, Android Media Performance Class, and Camera2 Hardware Level** (`LEGACY` / `LIMITED` / `FULL` / `LEVEL_3`).
+- Automatically benchmarks your phone at launch â€” **CPU cores & frequency, RAM, GPU float FBO support, Android Media Performance Class, and Camera2 Hardware Level** (`LEGACY` / `LIMITED` / `FULL` / `LEVEL_3`).
 - Dynamically scales into **4 adaptive compute tiers (`ENTRY`, `BALANCED`, `PERFORMANCE`, `ULTRA`)**:
   - **Mid-range & Budget Android phones**: Crisp 30/60 FPS real-time film preview without lag or memory pressure.
   - **Flagship devices**: Full multi-pass halation/bloom GPU shaders, 16-bit Bayer RAW capture, and multi-frame HDR fusion.
@@ -52,3 +53,5 @@
 - **Download APK**: https://github.com/Aman451645/LumenFilm/releases/latest
 
 **Keywords:** Android film camera app, analog camera Android APK, 35mm film simulation Android, 3D LUT camera app, 16-bit RAW DNG camera Android, Camera2 pro manual camera, Smart HDR computational photography, multi-lens telephoto ultra-wide camera, OpenGL ES film grain halation bloom, double exposure camera app, offline AI photography composition coach, Golden Ratio viewfinder guide, retro vintage camera Android, manual EV exposure dial.
+
+

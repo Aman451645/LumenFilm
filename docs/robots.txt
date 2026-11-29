@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://aman451645.github.io/LumenFilm/sitemap.xml
